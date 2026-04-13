@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+package-lock.json
+
+# 登录态（不要提交）
+.playwright/fanqie-profile/
+
+# 缓存
+.cache/
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试文件
+chapter.test.json
+*.test.json
+
+# 调试文件
+debug-*.mjs
+full-*.mjs
+*.png

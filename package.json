@@ -1,0 +1,29 @@
+{
+  "name": "fanqie-creator-tools",
+  "version": "1.0.0",
+  "description": "基于 Playwright 的番茄小说作家专区自动化工具",
+  "keywords": [
+    "fanqie",
+    "novel",
+    "playwright",
+    "automation",
+    "writer",
+    "publish"
+  ],
+  "author": "fanqie-creator-tools contributors",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "auth": "node ./src/auth-fanqie.mjs",
+    "view": "node ./src/open-fanqie-view.mjs",
+    "works": "node ./src/list-fanqie-works.mjs",
+    "chapter:publish": "node ./src/publish-fanqie-chapter.mjs",
+    "book:create": "node ./src/create-fanqie-book.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}
