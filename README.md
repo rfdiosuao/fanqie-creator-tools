@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
 # 番茄小说创作者工具
 
 基于 Playwright 的番茄小说作家专区自动化工具，支持作品管理、章节发布等功能。
